@@ -15,6 +15,8 @@ Ik heb een moodboard gemaakt zodat ik een beter overzicht had over de stijl. Hie
 ![Schermafbeelding 2023-12-08 112436](https://github.com/WesleySchorel/back-to-static-creative-coding/assets/112857487/4e8e8c11-82ad-474a-bcd9-86250a67bc77)
 
 ## Bouwen
+Tijdens de bouwfase heb ik de "kauwgomballen/ballenbak ballen" geanimeerd. Als er één op het scherm verschijnt stuitert de bal tot hij weer verdwijnt van het scherm.
+
 ```css
     @keyframes bounce {
       0%, 25%, 50%, 75%, 100% {
