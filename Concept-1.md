@@ -47,6 +47,10 @@ Tijdens de bouwfase heb ik de "kauwgomballen/ballenbak ballen" geanimeerd. Als e
 ```
 
 ## Presenteren
+Ik heb vrijdag een presentatie gegeven van mijn creative coding concept.
+
+https://github.com/WesleySchorel/back-to-static-creative-coding/assets/112857487/1e152499-161e-4cd8-8ede-dcf89229e8c9
+
 
 
 
