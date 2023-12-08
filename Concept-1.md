@@ -84,7 +84,9 @@ Deze JavaScript code tekent willekeurig gekleurde cirkels (kauwgomballen) op de 
 ```
 
 ## Presenteren
-Ik heb vrijdag een presentatie gegeven van mijn creative coding concept.
+Ik heb woensdag met medestudenten mijn moodboard bekeken en hebben besproken welke mogelijkheden er waren met mijn prompt. Mij leek het leuk als er af en toe een paar kauwgomballen/ballenbak ballen uit de cursor vallen.
+
+Ik heb vrijdag een presentatie gegeven van mijn creative coding concept voor de eerste- en tweedejaars. Ik gaf een kleine uitleg van wat mijn product geworden was en wat het idee er achter was.
 
 https://github.com/WesleySchorel/back-to-static-creative-coding/assets/112857487/1e152499-161e-4cd8-8ede-dcf89229e8c9
 
