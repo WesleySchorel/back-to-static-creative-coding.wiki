@@ -45,7 +45,8 @@ Tijdens de bouwfase heb ik de "kauwgomballen/ballenbak ballen" geanimeerd. Als e
       }
     }
 ```
-
+### Componenten
+Ik heb mijn creative coding spike gemaakt in een svelte component. 
 
 Deze JavaScript code tekent willekeurig gekleurde cirkels (kauwgomballen) op de pagina op de positie van de muis bij elke muisbeweging, met een vertraging van 1,8 seconden tussen elke cirkel.
 ```js
