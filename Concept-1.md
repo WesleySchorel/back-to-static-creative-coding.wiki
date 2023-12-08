@@ -7,7 +7,7 @@ Het prompt dat ik genereerde was "Comical ballenbak bubblegum cursor effect."
 Ik ben gaan onderzoeken wat deze prompt betekende. Ik kwam op veel verschillende ballenbakken die kauwgom gekleurd waren.
 
 ## Ontwerpen
-
+Tijdens de ontwerpfase heb ik een moodboard gemaakt en een paar schetsen op papier getekent.
 
 ### Moodboard
 Ik heb een moodboard gemaakt zodat ik een beter overzicht had over de stijl. Hier heb ik inspiratie uitgehaald voor mijn ontwerp.
