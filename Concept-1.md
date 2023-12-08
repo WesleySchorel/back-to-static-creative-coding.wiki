@@ -15,6 +15,35 @@ Ik heb een moodboard gemaakt zodat ik een beter overzicht had over de stijl. Hie
 ![Schermafbeelding 2023-12-08 112436](https://github.com/WesleySchorel/back-to-static-creative-coding/assets/112857487/4e8e8c11-82ad-474a-bcd9-86250a67bc77)
 
 ## Bouwen
+```css
+    @keyframes bounce {
+      0%, 25%, 50%, 75%, 100% {
+        transform: translateY(0);
+      }
+      12.5% {
+        transform: translateY(-20px);
+      }
+      37.5% {
+        transform: translateY(-30px);
+      }
+      62.5% {
+        transform: translateY(-20px);
+      }
+      87.5% {
+        transform: translateY(-10px);
+      }
+    }
+
+    @keyframes rotate {
+      0% {
+        transform: rotate(0deg);
+      }
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+```
+
 
 
 
