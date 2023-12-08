@@ -10,7 +10,10 @@ Ik ben gaan onderzoeken wat deze prompt betekende. Ik kwam op veel verschillende
 
 ### Moodboard
 Ik heb een moodboard gemaakt zodat ik een beter overzicht had over de stijl. Hier heb ik inspiratie uitgehaald voor mijn ontwerp.
+![Schermafbeelding 2023-12-08 112436](https://github.com/WesleySchorel/back-to-static-creative-coding/assets/112857487/4e8e8c11-82ad-474a-bcd9-86250a67bc77)
 
 ## Bouwen
+
+
 
 
