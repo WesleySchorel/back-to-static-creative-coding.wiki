@@ -46,6 +46,43 @@ Tijdens de bouwfase heb ik de "kauwgomballen/ballenbak ballen" geanimeerd. Als e
     }
 ```
 
+
+Deze JavaScript code tekent willekeurig gekleurde cirkels (kauwgomballen) op de pagina op de positie van de muis bij elke muisbeweging, met een vertraging van 1,8 seconden tussen elke cirkel.
+```js
+    document.addEventListener('DOMContentLoaded', function () {
+      let kanCirkelTekenen = true;
+
+      function tekenGekleurdeCirkel(event) {
+        if (kanCirkelTekenen) {
+          const kleuren = ['#ffd6e8', '#ffbdda', '#e89898'];
+          const willekeurigeKleur = kleuren[Math.floor(Math.random() * kleuren.length)];
+
+          const cirkel = document.createElement('div');
+          cirkel.className = 'cirkel';
+          cirkel.style.backgroundColor = willekeurigeKleur;
+
+          const x = event.clientX;
+          const y = event.clientY;
+
+          cirkel.style.left = `${x - 5}px`;
+          cirkel.style.top = `${y - 5}px`;
+
+          document.body.appendChild(cirkel);
+
+          kanCirkelTekenen = false;
+
+          // Interfall time
+          setTimeout(() => {
+            document.body.removeChild(cirkel);
+            kanCirkelTekenen = true;
+          }, 1800);
+        }
+      }
+
+      document.addEventListener('mousemove', tekenGekleurdeCirkel);
+    });
+```
+
 ## Presenteren
 Ik heb vrijdag een presentatie gegeven van mijn creative coding concept.
 
