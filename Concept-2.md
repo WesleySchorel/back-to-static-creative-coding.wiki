@@ -2,7 +2,7 @@
 ![Schermafbeelding 2023-12-13 141241](https://github.com/WesleySchorel/back-to-static-creative-coding/assets/112857487/6bffe462-3c10-43a0-8c35-39c462f60b4e)
 
 ## Analyse
-In de analysefase heb ik drie moodboards gemaakt na aanleiding van mijn promt.
+In de analysefase heb ik drie moodboards gemaakt na aanleiding van mijn concept roullete.
 ![Schermafbeelding 2023-12-13 151857](https://github.com/WesleySchorel/back-to-static-creative-coding/assets/112857487/de1628e8-942d-4e3d-b1bc-9f96032de41c)
 
 ![Schermafbeelding 2023-12-13 151844](https://github.com/WesleySchorel/back-to-static-creative-coding/assets/112857487/282e5829-12f9-4e9e-9059-8efb9ed87689)
@@ -11,6 +11,7 @@ In de analysefase heb ik drie moodboards gemaakt na aanleiding van mijn promt.
 
 ## Ontwerpfase
 ### Schetsen
+In de ontwerpfase heb ik snel een paar digitale schetsen gemaakt met inspiratie uit de moodboards.
 
 ![Schermafbeelding 2023-12-13 152024](https://github.com/WesleySchorel/back-to-static-creative-coding/assets/112857487/beb4440d-227c-4c48-ae74-cf722dc8dd8f)
 
@@ -19,7 +20,10 @@ In de analysefase heb ik drie moodboards gemaakt na aanleiding van mijn promt.
 ![Schermafbeelding 2023-12-13 152034](https://github.com/WesleySchorel/back-to-static-creative-coding/assets/112857487/7caf44c5-abe0-4c45-941c-18a534f07f3b)
 
 ### Figma
+In Figma heb ik de schetsen iets uitgebreider gemaakt door een hi-fi ontwerp te maken. 
 
 ![Schermafbeelding 2023-12-13 152059](https://github.com/WesleySchorel/back-to-static-creative-coding/assets/112857487/0c9606e2-2dfb-4cbf-84c5-670d10a72caf)
+
+## Website: https://[graceful-marshmallow-66e1ff.netlify.app](https://graceful-marshmallow-66e1ff.netlify.app/)/
 
 
