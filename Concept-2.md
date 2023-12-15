@@ -65,6 +65,6 @@ Ik heb in de bouwfase bento-box gebouwd. Ik heb deze vervolgens geanimeerd met k
 ```
 
 ## Website: 
-Link: [https://[graceful-marshmallow-66e1ff.netlify.app](https://graceful-marshmallow-66e1ff.netlify.app/)/](https://graceful-marshmallow-66e1ff.netlify.app/bentobox)
+Link: https://graceful-marshmallow-66e1ff.netlify.app/bentobox
 
 
