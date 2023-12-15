@@ -24,6 +24,8 @@ In Figma heb ik de schetsen iets uitgebreider gemaakt door een hi-fi ontwerp te 
 
 ![Schermafbeelding 2023-12-13 152059](https://github.com/WesleySchorel/back-to-static-creative-coding/assets/112857487/0c9606e2-2dfb-4cbf-84c5-670d10a72caf)
 
+
+
 ## Website: 
 Link: https://[graceful-marshmallow-66e1ff.netlify.app](https://graceful-marshmallow-66e1ff.netlify.app/)/
 
