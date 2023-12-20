@@ -8,11 +8,9 @@ Ik ben gaan onderzoeken wat deze prompt betekende. Ik kwam op een combinatie van
 
 ### Experimenten
 Eén van de kleur experimenten die ik gevonden heb die te maken heeft met mijn code spike was deze codepen: https://codepen.io/Yakudoo/pen/rJjOJx
-Ze hebben hier gebruik gemaakt van vele kleuren. De muis heeft invloed hoe de kleuren bewegen.
+Ze hebben hier gebruik gemaakt van vele kleuren. De muis heeft invloed hoe de kleuren bewegen. Ik wil hier nog inspiratie uithalen en toepassen op mijn website.
 
 ![image](https://github.com/WesleySchorel/back-to-static-creative-coding/assets/112857487/cf684d62-f902-431c-a6b1-0bde29cd4b1b)
-
-Ik wil hier nog inspiratie uithalen en toepassen op mijn website.
 
 ## Ontwerpen
 Tijdens de ontwerpfase heb ik een moodboard gemaakt en een paar schetsen gemaakt.
