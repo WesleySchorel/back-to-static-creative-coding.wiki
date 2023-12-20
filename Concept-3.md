@@ -34,6 +34,11 @@ Tijdens de bouwfase heb ik een 3D effect proberen te creëren door de Y hoogtes 
 Ik heb mijn creative coding spike gemaakt in een svelte component. 
 Door het maken van mijn creative coding spike in een component zorg ik ervoor dat het herbruikbaar is op alle pagina´s. Hierdoor hoef je jezelf niet te herhalen. DRY. 
 
+## Testen
+Hieronder zie je een video met de 90s space animation die ik gemaakt heb.
+
+https://github.com/WesleySchorel/back-to-static-creative-coding/assets/112857487/0156ccba-9c4d-434b-aa83-e399a7acfea3
+
 
 
 
