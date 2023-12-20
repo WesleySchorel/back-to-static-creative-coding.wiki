@@ -7,12 +7,18 @@ Het prompt dat ik genereerde was "Magical 90s space Psychedelia horizon"
 Ik ben gaan onderzoeken wat deze prompt betekende. Ik kwam op een combinatie van Synthwave backgrounds en Psychedelic waves.
 
 ## Ontwerpen
-Tijdens de ontwerpfase heb ik een moodboard gemaakt en een paar schetsen op papier getekent.
+Tijdens de ontwerpfase heb ik een moodboard gemaakt en een paar schetsen gemaakt.
 
 ### Moodboard
 Ik heb een moodboard gemaakt zodat ik een beter overzicht had over de stijl. Hier heb ik inspiratie uitgehaald voor mijn ontwerp.
 
 ![image](https://github.com/WesleySchorel/back-to-static-creative-coding/assets/112857487/5d1dd051-16df-4845-bf9a-b3994617486e)
+
+### Figma
+In figma heb ik snel een idee uitgewerkt:
+
+![image](https://github.com/WesleySchorel/back-to-static-creative-coding/assets/112857487/8de40a53-5650-425e-8ae0-00e937858684)
+
 
 ## Bouwen
 Tijdens de bouwfase heb ik een 3D effect proberen te creëren door de Y hoogtes van de animaties te veranderen. 
