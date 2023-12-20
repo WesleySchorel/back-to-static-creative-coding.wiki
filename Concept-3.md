@@ -25,6 +25,9 @@ In figma heb ik snel een idee uitgewerkt:
 
 ![image](https://github.com/WesleySchorel/back-to-static-creative-coding/assets/112857487/8de40a53-5650-425e-8ae0-00e937858684)
 
+![image](https://github.com/WesleySchorel/back-to-static-creative-coding/assets/112857487/748b6301-8c3a-4b62-8d55-02e440071c96)
+
+
 
 ## Bouwen
 Tijdens de bouwfase heb ik een 3D effect proberen te creëren door de Y hoogtes van de animaties te veranderen. 
